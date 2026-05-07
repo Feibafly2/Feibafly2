@@ -1,12 +1,13 @@
-# Feibafly
+# Branchrise
 
-I build AI automation tools, physical UI robots, and focused Python/TypeScript projects.
+I make games, automation tools, and strange little systems.
 
-My current direction is practical automation: software that can observe, decide, and act, sometimes all the way into real hardware.
+The name comes from a simple idea: small branches grow upward. I like building small, practical prototypes that can keep growing into games, tools, workflows, and hardware experiments.
 
 ## Focus
 
 - AI-assisted workflow automation
+- Small games and interactive experiments
 - OCR and computer-vision control loops
 - Physical UI robotics with low-cost motion hardware
 - Python tools and TypeScript interfaces
@@ -14,10 +15,10 @@ My current direction is practical automation: software that can observe, decide,
 
 ## Featured Public Work
 
-- [autoControlBasedOnThreeAxisMechine](https://github.com/Feibafly2/autoControlBasedOnThreeAxisMechine)  
+- [autoControlBasedOnThreeAxisMechine](https://github.com/Branchrise/autoControlBasedOnThreeAxisMechine)  
   OCR-driven physical automation prototype for operating a phone-like device with a three-axis slider, TB6600 drivers, Arduino, ESP8266, and a stylus end effector.
 
-- [hengjing](https://github.com/Feibafly2/hengjing)  
+- [hengjing](https://github.com/Branchrise/hengjing)  
   Fork of an MCP/Tauri tool for AI conversation continuation, memory, and popup interaction.
 
 ## Tech I Use
@@ -26,4 +27,4 @@ Python, TypeScript, JavaScript, Vue, React, Tauri, Rust, PyQt5, OpenCV, Arduino,
 
 ## Current Direction
 
-I am reshaping this GitHub around fewer, stronger projects. Older experiments are private or archived; public work is being documented with safer configs, clearer READMEs, and simulation paths before real hardware is involved.
+I am shaping this GitHub around fewer, stronger public projects. Older experiments are private or archived; public work is being documented with safer configs, clearer READMEs, and simulation paths before real hardware is involved.

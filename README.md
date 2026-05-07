@@ -1,46 +1,29 @@
-# Hi, I'm Feibafly
+# Feibafly
 
-I build practical tools around AI automation, frontend interfaces, Python workflows, and hardware control.
+I build AI automation tools, physical UI robots, and focused Python/TypeScript projects.
 
-Right now I am especially interested in:
+My current direction is practical automation: software that can observe, decide, and act, sometimes all the way into real hardware.
 
-- AI-assisted workbenches and workflow automation
-- Python tools that turn repeated work into one-click flows
-- Frontend products with clean, usable interfaces
-- Hardware/software integration for real-world control systems
+## Focus
 
-## Featured Work
+- AI-assisted workflow automation
+- OCR and computer-vision control loops
+- Physical UI robotics with low-cost motion hardware
+- Python tools and TypeScript interfaces
+- Clean project packaging and simulation-first development
 
-### AI and Automation
-
-- [WorkScript](https://github.com/Feibafly2/WorkScript)  
-  A private AI scene and shot workflow tool for richer creative workbench automation.
-
-- [AutoWorkFlow](https://github.com/Feibafly2/AutoWorkFlow)  
-  A Python automation workflow project exploring agent-style task nodes and one-click startup flows.
-
-- [hengjing](https://github.com/Feibafly2/hengjing)  
-  A forked MCP/Tauri project for AI conversation intervention, continuation prompts, memory, and popup interaction.
-
-### Engineering Projects
+## Featured Public Work
 
 - [autoControlBasedOnThreeAxisMechine](https://github.com/Feibafly2/autoControlBasedOnThreeAxisMechine)  
-  A Python-based automation and control project for a three-axis machine, combining scheduling, device communication, and UI control.
+  OCR-driven physical automation prototype for operating a phone-like device with a three-axis slider, TB6600 drivers, Arduino, ESP8266, and a stylus end effector.
 
-### Web and Portfolio
-
-- [portfolioPage](https://github.com/Feibafly2/portfolioPage)  
-  My personal portfolio site.  
-  Live: https://feibafly2.github.io/portfolioPage/
-
-- [NewBegin](https://github.com/Feibafly2/NewBegin)  
-  A visual web experiment and creative interface project.  
-  Live: https://feibafly2.github.io/NewBegin/
+- [hengjing](https://github.com/Feibafly2/hengjing)  
+  Fork of an MCP/Tauri tool for AI conversation continuation, memory, and popup interaction.
 
 ## Tech I Use
 
-Python, JavaScript, TypeScript, Vue, React, Tauri, Rust, HTML/CSS, automation tooling, and GitHub Actions.
+Python, TypeScript, JavaScript, Vue, React, Tauri, Rust, PyQt5, OpenCV, Arduino, ESP8266/ESP32, and GitHub Actions.
 
 ## Current Direction
 
-I am shaping my GitHub around practical AI tools, automation systems, and polished frontend experiences. Older course labs and one-off experiments are kept as archived learning records, while active projects are being documented and refined.
+I am reshaping this GitHub around fewer, stronger projects. Older experiments are private or archived; public work is being documented with safer configs, clearer READMEs, and simulation paths before real hardware is involved.
